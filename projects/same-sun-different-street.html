@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Same Sun, Different Street | Leslie Vanegas</title>
+<meta name="description" content="A public-screen and AR concept that turns NYC's Heat Vulnerability Index into heat-wave help residents can actually use.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="case">
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<nav class="case-nav" aria-label="Primary Navigation">
+  <a href="../index.html#top" class="logo"><i></i>LV</a>
+  <a href="../index.html#work" class="back">← All work</a>
+</nav>
+
+<header class="case-hero">
+  <p class="eyebrow">UX research · Civic design · Data storytelling</p>
+  <h1>Same Sun, <em>Different Street</em></h1>
+  <p class="case-sub">Turning NYC’s Heat Vulnerability Index into something people can use.</p>
+  <dl class="case-facts">
+    <div><dt>Role</dt><dd>Research, UX/UI design, prototyping</dd></div>
+    <div><dt>Timeline</dt><dd>Fall 2026</dd></div>
+    <div><dt>Tools</dt><dd>Figma, FigJam, NYC Open Data</dd></div>
+    <div><dt>Data</dt><dd>DOHMH Heat Vulnerability Index Rankings</dd></div>
+  </dl>
+</header>
+
+<main id="main-content">
+  <figure class="case-media wide">
+    <video controls muted playsinline preload="metadata" poster="same-sun/cover.jpg">
+      <source src="same-sun/walkthrough.mp4" type="video/mp4">
+    </video>
+    <figcaption>Prototype walkthrough: LinkNYC kiosks and subway screens showing the four features in place.</figcaption>
+  </figure>
+
+  <section class="case-block">
+    <h2>The <em>problem</em></h2>
+    <div class="case-text">
+      <p>New York’s Heat Vulnerability Index ranks every neighborhood from 1 to 5 by how likely its residents are to die during extreme heat. It’s built from income, green space, surface temperature, race, and air-conditioning access. The city uses it to decide where cooling resources go.</p>
+      <p>Digging into the dataset, I found a blind spot. The index counts whether a household <strong>owns</strong> an AC unit, not whether it can <strong>afford to run</strong> one. A family that keeps its unit off to control the electric bill is counted as protected. The people at highest risk can look statistically “safe.”</p>
+      <p class="pull">The HVI tells planners where risk is. It doesn’t tell residents what to do about it.</p>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2>Who it’s <em>for</em></h2>
+    <div class="case-text">
+      <p>My primary audience is transit-dependent residents of HVI 4–5 neighborhoods, especially renters without reliable AC, elderly people living alone, and caregivers. Their goals are simple: stay cool without a financial hit, get around without heat exposure, know where relief is, and get a landlord to fix a broken unit.</p>
+      <p>Today they ration AC, retreat to libraries or malls, lean on neighbors, or call 311. The barriers are cost, awareness of rights and resources, mobility, fear of reporting a landlord, limited time, and uneven access to smartphones and data.</p>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2>What already <em>exists</em></h2>
+    <div class="case-text">
+      <p>I compared the city’s own tools: the <strong>Cool Options</strong> cooling center finder and Parks’ <strong>Cool It! NYC</strong> guide. Both answer “where do I go?” well, and Cool It! even uses the HVI to place resources. But both assume you already know to look for them, and neither explains <em>why</em> your block is at risk, addresses the cost of cooling at home, or connects residents to advocacy.</p>
+      <p>That gap became the opportunity: bring relief information into public space, make the ownership-versus-usage gap visible, and route residents’ own reports to people who can act on them.</p>
+    </div>
+  </section>
+
+  <section class="case-block story">
+    <h2>A story the data <em>missed</em></h2>
+    <div class="case-text">
+      <p>To make the blind spot feel real, I wrote a short story and an explorable scene around Ms. Elena, who lives on the top floor of a walk-up in an HVI-5 neighborhood. Her grandson installed an AC unit. It works. When she turns it on, the room cools, and the meter by the door climbs in dollars, not degrees. She turns it off.</p>
+      <p>The index counts her as safe. She isn’t. That contradiction drove every design decision that followed.</p>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2>The <em>question</em></h2>
+    <div class="case-text">
+      <p class="pull">How might we turn the HVI from a static planning document into a living, personal, actionable tool that helps residents protect themselves, advocate for their communities, and navigate extreme heat in real time?</p>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2>The <em>concept</em></h2>
+    <div class="case-text">
+      <p>A spatial layer at subway entrances, bus shelters, and sidewalks, reached through public touch screens like LinkNYC kiosks, with an optional AR phone view. Public screens meet people where they already wait, with no app download, data plan, or prior awareness needed.</p>
+    </div>
+  </section>
+
+  <div class="feature-grid">
+    <figure>
+      <img src="same-sun/screen-22.jpg" alt="LinkNYC kiosk mockup showing an extreme heat alert and the neighborhood's HVI score of 5 out of 5" loading="lazy">
+      <figcaption><span>01</span> <strong>Heat-wave alert.</strong> Shows how your neighborhood is disproportionately affected, not just the temperature.</figcaption>
+    </figure>
+    <figure>
+      <img src="same-sun/screen-30.jpg" alt="Kiosk screen titled Why is it hotter here, comparing local temperature, AC access, green space and income to the city average" loading="lazy">
+      <figcaption><span>02</span> <strong>Why is it hotter here?</strong> Explains the structural factors behind the score in plain language.</figcaption>
+    </figure>
+    <figure>
+      <img src="same-sun/screen-46.jpg" alt="Kiosk screen with a map of nearby cooling centers and their hours" loading="lazy">
+      <figcaption><span>03</span> <strong>Find a cool place.</strong> A map of the nearest cooling centers and other cool places.</figcaption>
+    </figure>
+    <figure>
+      <img src="same-sun/screen-54.jpg" alt="Kiosk screen showing a street-view route with turn-by-turn directions along a shaded path" loading="lazy">
+      <figcaption><span>04</span> <strong>Cooler path planner.</strong> Routes through tree canopy and shade using vegetative-cover data. A fifth flow, Document Conditions, lets residents anonymously report broken AC or indoor heat for organizers and legal aid.</figcaption>
+    </figure>
+  </div>
+
+  <section class="case-block">
+    <h2>Designed for <em>access</em></h2>
+    <div class="case-text">
+      <ul class="case-list">
+        <li><strong>Language:</strong> multilingual, starting with English and Spanish.</li>
+        <li><strong>Vision:</strong> audio output, high contrast, screen-reader support.</li>
+        <li><strong>Mobility and cognition:</strong> large touch targets, short interactions, low reading level.</li>
+        <li><strong>Tech access:</strong> the public-screen version works with no phone or data plan.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2>Ethics &amp; <em>open questions</em></h2>
+    <div class="case-text">
+      <p>Public screens are public. Anyone nearby can see what you tap, a conditions report could expose someone’s housing situation, and aggregated data could stigmatize a block or even accelerate gentrification if advocacy succeeds. My responsibility is to make sure this data never becomes a tool of surveillance, displacement, or harm for the communities it’s meant to serve.</p>
+      <p>The next step is to talk with residents of high-HVI neighborhoods and learn whether they want this, and what form would feel most useful, trusted, and safe.</p>
+    </div>
+  </section>
+</main>
+
+<nav class="case-next" aria-label="More work">
+  <a href="../index.html#work">← Back to all work</a>
+</nav>
+
+<footer><p>© 2026 Leslie Vanegas. All rights reserved.</p></footer>
+</body>
+</html>

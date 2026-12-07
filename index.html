@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Leslie Vanegas | A Collection of Curious Things</title>
+<title>Leslie Vanegas | Designer · Storyteller · Creative Technologist</title>
+<meta name="description" content="Portfolio of Leslie Vanegas, an NYU Integrated Design and Media student designing interactive stories and accessible, human-centered experiences.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Special+Elite&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -14,7 +15,7 @@
 <!-- INTRO -->
 <div id="intro" role="dialog" aria-label="Opening animation">
   <button class="skip-intro" id="skip">Skip intro</button>
-  <p class="intro-kicker">A collection of curious things by</p>
+  <p class="intro-kicker">A collection of stories by</p>
   <p class="intro-name" aria-hidden="true">Leslie Vanegas</p>
 
   <!-- flying curiosities: replace SVGs with <img> if you have object photos -->
@@ -44,9 +45,9 @@
   <div class="hero-ghost" aria-hidden="true"><span>LESLIE</span><span>VANEGAS</span></div>
 
   <div class="hero-copy" id="main-content">
-    <p class="eyebrow">Designer · Storyteller · Maker of worlds</p>
+    <p class="eyebrow">Designer · Storyteller · Creative Technologist</p>
     <h1>Leslie <em>Vanegas</em></h1>
-    <p class="note">I turn curious ideas into tactile stories, memorable identities, and little worlds you can get lost in.<!-- replace with your professional summary --></p>
+    <p class="note">I turn curious ideas into tactile stories, memorable identities, and little worlds you can get lost in.</p>
   </div>
 
   <div class="obj o-ticket"><svg viewBox="0 0 100 60"><rect width="100" height="60" rx="4" fill="#470024"/><rect x="6" y="6" width="88" height="48" fill="none" stroke="#efddd3" stroke-dasharray="3 2"/><polygon points="50,14 70,38 30,38" fill="#efddd3"/></svg><span class="tag">01 Same Sun, Different Street</span></div>
@@ -54,15 +55,15 @@
   <div class="obj o-horse"><svg viewBox="0 0 80 120"><rect x="38" y="0" width="4" height="120" fill="#3c183c"/><ellipse cx="40" cy="58" rx="30" ry="18" fill="#d8c2b8"/><circle cx="62" cy="40" r="10" fill="#d8c2b8"/><rect x="20" y="70" width="5" height="26" fill="#470024"/><rect x="52" y="70" width="5" height="26" fill="#470024"/></svg><span class="tag">03 My Foreign Chapters</span></div>
   <div class="obj o-fortune"><svg viewBox="0 0 100 90"><polygon points="50,5 95,45 50,85 5,45" fill="#f9ece5" stroke="#470024" stroke-width="3"/><polygon points="50,25 70,45 50,65 30,45" fill="#470024"/><circle cx="50" cy="45" r="8" fill="#a9ded8"/></svg><span class="tag">04 Blood of the Earth</span></div>
 
-  <a class="follow" href="#work">Follow the threads<br>↓</a>
+  <a class="follow" href="#work">See the work<br>↓</a>
 </header>
 
-<div class="marquee" aria-hidden="true"><div>&nbsp;Brand worlds ◆ Storytelling ◆ Object making ◆ Art direction ◆ Brand worlds ◆ Storytelling ◆ Object making ◆ Art direction ◆ Brand worlds ◆ Storytelling ◆ Object making ◆ Art direction ◆ Brand worlds ◆ Storytelling ◆ Object making ◆ Art direction ◆ </div></div>
+<div class="marquee" aria-hidden="true"><div>&nbsp;UX research ◆ Interactive storytelling ◆ Accessibility ◆ Creative technology ◆ UX research ◆ Interactive storytelling ◆ Accessibility ◆ Creative technology ◆ UX research ◆ Interactive storytelling ◆ Accessibility ◆ Creative technology ◆ </div></div>
 
 <main>
 <section id="work">
   <div class="work-head">
-    <p>Selected curiosities</p>
+    <p>Selected work</p>
     <h2>Things I’ve brought to <em>life.</em></h2>
   </div>
 
@@ -87,13 +88,12 @@
 
 <section id="about">
   <div class="about-in">
-    <div class="pile" aria-hidden="true"><span>🌺</span><span>🔘</span><span>✦</span><span>🪡</span><span>🌿</span><span>🎭</span></div>
-    <div>
-      <img class="headshot" src="headshot.jpg" alt="Professional headshot of Leslie Vanegas">
+        <div>
+      <img class="headshot" src="headshot.jpg" alt="Leslie Vanegas smiling over her shoulder">
       <p class="eyebrow sm">A note from Leslie</p>
-      <h2>I like ideas with <em>a pulse.</em></h2>
-      <p>I’m a multidisciplinary creative drawn to the handmade, the theatrical, and the unexpected. My practice moves between visual identity, art direction, objects, and stories—always looking for the detail that makes something feel alive.</p>
-      <div aria-label="Skills"><span class="skill">Python</span><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span></div>
+      <h2>I design for <em>real people.</em></h2>
+      <p>I’m an Integrated Design and Media student at NYU Tandon, minoring in Disability Studies. I start with research, then build: interactive narratives, websites, and spatial installations that make information easier to understand and harder to forget.</p>
+      <div aria-label="Skills"><span class="skill">UX research</span><span class="skill">Figma</span><span class="skill">Adobe Creative Cloud</span><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">Python</span><span class="skill">GitHub</span><span class="skill">Canva</span><span class="skill">Spanish</span><span class="skill">French</span></div>
     </div>
   </div>
 </section>
@@ -121,12 +121,12 @@ let opened=false;
 function finish(){intro.classList.add('done');document.body.classList.remove('locked');}
 function openBox(){
   if(opened)return;opened=true;intro.classList.add('open');
-  setTimeout(finish,3600);
+  setTimeout(finish,2400);
 }
 document.getElementById('box').onclick=openBox;
 document.getElementById('open').onclick=openBox;
 document.getElementById('skip').onclick=finish;
-setTimeout(openBox,1800); // auto-opens like the recording
+setTimeout(openBox,600);
 
 const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('.nav-links');
 toggle.addEventListener('click',()=>{

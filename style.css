@@ -1,6 +1,6 @@
 :root{
   --plum:#260c3a; --plum-deep:#1a0829; --burgundy:#50001a; --wine:#6b0f2a;
-  --cream:#e8dcc8; --paper:#f1e8d6; --ink:#1c1018; --gold:#c9963f; --tan:#c9ab80;
+  --cream:#e8dcc8; --paper:#f1e8d6; --ink:#1c1018; --gold:#5a5100; --tan:#c9ab80;
   --serif:"Cormorant Garamond",Georgia,serif; --type:"Special Elite","Courier New",monospace;
 }
 *{margin:0;padding:0;box-sizing:border-box}
@@ -10,7 +10,7 @@ body.locked{overflow:hidden;height:100vh}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 
-.skip-link{position:absolute;left:0;top:-48px;background:var(--gold);color:#000;padding:8px 14px;z-index:3000;font-weight:bold}
+.skip-link{position:absolute;left:0;top:-48px;background:var(--gold);color:#fff;padding:8px 14px;z-index:3000;font-weight:bold}
 .skip-link:focus{top:0}
 
 /* ========== INTRO: THE BOX ========== */
@@ -115,7 +115,7 @@ h2 em{color:var(--gold)}
 #contact{background:var(--burgundy);text-align:center;padding:9rem 2rem 5rem}
 #contact h2 em{display:block}
 .start{display:inline-flex;gap:.7rem;margin-top:2.5rem;padding:.9rem 1.8rem;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-size:.82rem;transition:background .3s,color .3s}
-.start:hover{background:var(--gold);color:var(--burgundy)}
+.start:hover{background:var(--gold);color:var(--cream)}
 .links{margin-top:3rem;display:flex;gap:2rem;justify-content:center;flex-wrap:wrap;font-size:.75rem}
 .links a{color:var(--cream)}
 
@@ -162,10 +162,10 @@ figcaption{font-size:.72rem;color:var(--tan);margin-top:.9rem;line-height:1.6}
 .lightbox img{max-width:100%;max-height:82vh;object-fit:contain;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.6);cursor:default}
 .lb-cap{max-width:70ch;text-align:center;font-size:.78rem;color:var(--tan);margin-top:1rem}
 .lb-close{position:absolute;top:1rem;right:1.2rem;background:none;border:1px solid var(--gold);color:var(--gold);font:inherit;font-size:1.1rem;width:2.6rem;height:2.6rem;cursor:pointer}
-.lb-close:hover{background:var(--gold);color:var(--plum)}
+.lb-close:hover{background:var(--gold);color:var(--cream)}
 .live-link{display:flex;width:fit-content;margin-left:max(0px,calc((100% - 1000px)/2));margin-top:2rem;color:var(--wine);border-color:var(--wine)}
 .live-link:hover{background:var(--wine);color:var(--cream)}
-.case-audio{margin-top:1.6rem;padding:1.2rem 1.4rem;border:1px dashed rgba(201,150,63,.6)}
+.case-audio{margin-top:1.6rem;padding:1.2rem 1.4rem;border:1px dashed rgba(90,81,0,.6)}
 .case-audio .eyebrow{color:var(--gold);margin-bottom:.8rem}
 .case-audio audio{width:100%}
 .devices{max-width:900px;margin:0 auto 5rem;display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem;align-items:end}

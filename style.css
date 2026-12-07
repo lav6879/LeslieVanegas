@@ -93,7 +93,7 @@ h2 em{color:var(--gold)}
 .piece p{font-size:.82rem;max-width:34ch;margin-bottom:1.2rem}
 .piece a{color:var(--gold);font-size:.75rem;text-decoration:none;border-bottom:1px solid var(--gold)}
 .photo{position:relative;background:var(--paper);padding:14px 14px 38px;box-shadow:0 20px 40px rgba(0,0,0,.45);transition:transform .5s}
-.photo::before{content:"";position:absolute;top:-14px;left:50%;width:90px;height:26px;transform:translateX(-50%);background:rgba(201,150,63,.8)}
+.photo::before{content:"";position:absolute;top:-14px;left:50%;width:90px;height:26px;transform:translateX(-50%);background:rgba(90,81,0,.8)}
 .photo .frame{background:linear-gradient(#d4b48a,#c49d6e);aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden}
 .photo .frame img{width:100%;height:100%;object-fit:cover}
 .piece:nth-child(odd) .photo{transform:rotate(3deg)}.piece:nth-child(even) .photo{transform:rotate(-3deg)}

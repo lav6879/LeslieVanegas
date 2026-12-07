@@ -55,6 +55,7 @@
   <div class="obj o-horse"><svg viewBox="0 0 80 120"><rect x="38" y="0" width="4" height="120" fill="#3c183c"/><ellipse cx="40" cy="58" rx="30" ry="18" fill="#d8c2b8"/><circle cx="62" cy="40" r="10" fill="#d8c2b8"/><rect x="20" y="70" width="5" height="26" fill="#470024"/><rect x="52" y="70" width="5" height="26" fill="#470024"/></svg><span class="tag">03 My Foreign Chapters</span></div>
   <div class="obj o-fortune"><svg viewBox="0 0 100 90"><polygon points="50,5 95,45 50,85 5,45" fill="#f9ece5" stroke="#470024" stroke-width="3"/><polygon points="50,25 70,45 50,65 30,45" fill="#470024"/><circle cx="50" cy="45" r="8" fill="#a9ded8"/></svg><span class="tag">04 Blood of the Earth</span></div>
 
+  <button class="motion-toggle" id="motion" aria-pressed="false">Pause motion</button>
   <a class="follow" href="#work">See the work<br>↓</a>
 </header>
 
@@ -128,6 +129,8 @@ document.getElementById('open').onclick=openBox;
 document.getElementById('skip').onclick=finish;
 setTimeout(openBox,600);
 
+const mt=document.getElementById('motion');
+mt.addEventListener('click',()=>{const p=document.body.classList.toggle('paused');mt.setAttribute('aria-pressed',p);mt.textContent=p?'Play motion':'Pause motion';});
 const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('.nav-links');
 toggle.addEventListener('click',()=>{
   const ex=toggle.getAttribute('aria-expanded')==='true';

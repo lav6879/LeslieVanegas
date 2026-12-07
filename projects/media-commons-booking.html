@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Media Commons Booking Tool | Leslie Vanegas</title>
+<meta name="description" content="A UX redesign of the 370 Jay Street Media Commons booking site so students can find and book the right room without asking the front desk for help.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="case">
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<nav class="case-nav" aria-label="Primary Navigation">
+  <a href="../index.html#top" class="logo"><i></i>LV</a>
+  <a href="../index.html#work" class="back">← All work</a>
+</nav>
+
+<header class="case-hero">
+  <p class="eyebrow">UX research · Interaction design · Responsive web</p>
+  <h1>Media Commons <em>Booking Tool</em></h1>
+  <p class="case-sub">Redesigning how NYU students reserve the rooms their tuition already pays for.</p>
+  <dl class="case-facts">
+    <div><dt>Role</dt><dd>Solo project: research, UX/UI design, usability testing</dd></div>
+    <div><dt>Course</dt><dd>UX Design midterm sprint, Fall 2026</dd></div>
+    <div><dt>Tools</dt><dd>Figma, FigJam</dd></div>
+    <div><dt>Platforms</dt><dd>Desktop and mobile web</dd></div>
+  </dl>
+</header>
+
+<main id="main-content">
+  <figure class="case-media">
+    <img src="media-commons/select-time.jpg" alt="Redesigned booking step showing a five-step progress bar, a weekly calendar, photo cards for each room, and a pop-up with details and a photo of the 202 Lecture Hall">
+    <figcaption>The redesigned “Select time” step: a progress bar, room photo cards, and room details right where you choose.</figcaption>
+  </figure>
+
+  <section class="case-block">
+    <h2>The <em>problem</em></h2>
+    <div class="case-text">
+      <p>The 370 Jay Street Media Commons has motion capture, black boxes, ballrooms, and a lecture hall, all bookable by students. But the booking site makes students guess. The calendar doesn’t clearly show what’s open, the room and equipment information lives on separate pages, and the form asks for a “liaison” or “sponsor” most people have never heard of.</p>
+      <p class="pull">Students fund these spaces through tuition. The least the booking experience can do is get out of the way.</p>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2>An inside <em>view</em></h2>
+    <div class="case-text">
+      <p>I work the Media Commons front desk as a Production Assistant, so I’m the first person students come to when booking goes wrong. I point them to the QR code, then watch them get stuck. Three patterns came up again and again: the landing page doesn’t feel like a starting point, nobody knows who their liaison is, and nobody expects the form to be that long.</p>
+    </div>
+  </section>
+
+  <div class="feature-grid">
+    <figure>
+      <img src="media-commons/before-landing.jpg" alt="The original Media Commons landing page on a laptop: a mostly blank white page with a small card" loading="lazy">
+      <figcaption><strong>Before:</strong> the original landing page gives first-time visitors almost nothing to start from.</figcaption>
+    </figure>
+    <figure>
+      <img src="media-commons/before-bookings.jpg" alt="The original bookings dashboard on a laptop: dense rows of filter chips, an empty table, and a faint request a reservation link" loading="lazy">
+      <figcaption><strong>Before:</strong> the bookings dashboard buries the main action under rows of filters.</figcaption>
+    </figure>
+  </div>
+
+  <figure class="case-media">
+    <img src="media-commons/user-flow.jpg" alt="User flow diagram of the booking process from opening the site to approval, with friction points highlighted" loading="lazy">
+    <figcaption>Mapping the current booking flow to find where students drop off or end up asking for help.</figcaption>
+  </figure>
+
+  <section class="case-block">
+    <h2>What I <em>found</em></h2>
+    <div class="case-text">
+      <p>I observed three students booking a space. <strong>All three</strong> ended up asking the desk for help, and first-time patrons got stuck on the very first screen. Every point of confusion was about missing information, not ability:</p>
+      <ul class="case-list quotes">
+        <li>“What’s the difference between ‘book’ and ‘request a reservation’?”</li>
+        <li>“Is the sponsor my professor?”</li>
+        <li>“Do all of these rooms allow projector setup?”</li>
+        <li>“I just need the space for class homework. Which booking type should I select?”</li>
+      </ul>
+      <p>Secondary research backed this up. Usability studies of room booking at UNC-Chapel Hill and Texas Tech found the same needs: room details and photos at the point of booking. Peer schools using LibCal and Skedda already show equipment and booking rules inside the flow. The current site also breaks two basic usability principles: information isn’t where the decision happens, and the same action goes by two different names.</p>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2>The <em>challenge</em></h2>
+    <div class="case-text">
+      <p class="pull">Patrons can’t confidently find and reserve the right room, because the details they need live outside the booking flow, and the form asks for things they don’t know until they’re halfway through.</p>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2>What I <em>changed</em></h2>
+    <div class="case-text">
+      <ul class="case-list">
+        <li><strong>Visual room cards:</strong> photos, capacity, and details for every room, shown while you pick a time.</li>
+        <li><strong>One word for one action:</strong> everything is “Book.” No more “Book” versus “Request a reservation.”</li>
+        <li><strong>Liaison lookup:</strong> a sponsor dropdown organized by department, so nobody has to type in a name they don’t know.</li>
+        <li><strong>Step-by-step booking:</strong> the long form becomes five steps (Affiliation, Select Time, Details, Services, Confirmation) with a progress bar, plus an up-front warning when a request needs approval.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="feature-grid">
+    <figure>
+      <img src="media-commons/bookings.jpg" alt="Redesigned bookings dashboard with tabs for upcoming, pending approval and past, and a clear purple Book button" loading="lazy">
+      <figcaption><span>01</span> <strong>Bookings dashboard.</strong> Simple tabs and one clear “Book” button.</figcaption>
+    </figure>
+    <figure>
+      <img src="media-commons/details.jpg" alt="Redesigned reservation details step with a summary sidebar, an approval required notice, and a sponsor dropdown listing department liaisons" loading="lazy">
+      <figcaption><span>02</span> <strong>Details step.</strong> A summary sidebar, an approval notice, and a sponsor dropdown grouped by department.</figcaption>
+    </figure>
+  </div>
+
+  <figure class="case-media">
+    <img src="media-commons/mobile.jpg" alt="Eight mobile screens of the redesigned booking flow, from the landing page through room selection, time selection, and reservation details" loading="lazy">
+    <figcaption>The full flow on mobile, where most students scan the front-desk QR code. The navigation stays pinned to the top.</figcaption>
+  </figure>
+
+  <section class="case-block">
+    <h2>Testing &amp; <em>results</em></h2>
+    <div class="case-text">
+      <p>I tested the prototype with three students, one first-timer and two returning patrons. Each one tried to complete a full booking, find their department liaison, and finish without staff help.</p>
+      <p class="pull">3 of 3 completed a booking without asking for help, compared with 0 of 3 on the original site.</p>
+      <ul class="case-list quotes">
+        <li>“I like that I can see the room before I book it. I didn’t have to guess if it had the right equipment.”</li>
+        <li>“The progress bar at the top gave me a sense of how long the form would be.”</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2>What I’d do <em>next</em></h2>
+    <div class="case-text">
+      <p>The first-time tester still paused at “Sponsor/Liaison” because the term itself was unfamiliar, even though the dropdown helped. With more time, I would add a short helper tooltip that explains the term in plain language, and equipment icons with live availability on each room card.</p>
+    </div>
+  </section>
+</main>
+
+<nav class="case-next" aria-label="More work">
+  <a href="../index.html#work">← Back to all work</a>
+</nav>
+
+<footer><p>© 2026 Leslie Vanegas. All rights reserved.</p></footer>
+</body>
+</html>

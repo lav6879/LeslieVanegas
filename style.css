@@ -108,7 +108,7 @@ h2 em{color:var(--teal)}
 .eyebrow.sm{color:var(--wine)}
 .skill{display:inline-block;padding:.3rem .9rem;margin:.3rem .4rem 0 0;border:1px solid var(--wine);color:var(--wine);font-size:.72rem;transition:background .3s,color .3s}
 .skill:hover{background:var(--wine);color:var(--cream)}
-.headshot{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid var(--paper);box-shadow:0 8px 20px rgba(0,0,0,.25);transform:rotate(-4deg);margin-bottom:1.2rem}
+.headshot{display:block;width:170px;height:189px;object-fit:cover;border:7px solid var(--paper);border-bottom-width:26px;box-shadow:0 8px 20px rgba(0,0,0,.25);transform:rotate(-4deg);margin-bottom:1.2rem}
 
 /* ========== CONTACT ========== */
 #contact{background:var(--burgundy);text-align:center;padding:9rem 2rem 5rem}

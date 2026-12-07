@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Foreign Chapters | Leslie Vanegas</title>
+<meta name="description" content="An interactive digital travel journal about rediscovering childlike wonder while studying abroad, told through narration, photos, and video.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="case">
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<nav class="case-nav" aria-label="Primary Navigation">
+  <a href="../index.html#top" class="logo"><i></i>LV</a>
+  <a href="../index.html#work" class="back">← All work</a>
+</nav>
+
+<header class="case-hero">
+  <p class="eyebrow">Transmedia storytelling · Web design · Front-end development</p>
+  <h1>My Foreign <em>Chapters</em></h1>
+  <p class="case-sub">A travel journal turned immersive digital story about rediscovering childlike wonder.</p>
+  <dl class="case-facts">
+    <div><dt>Role</dt><dd>Solo project: writing, photography, audio, design, code</dd></div>
+    <div><dt>Course</dt><dd>Transmedia Storytelling, NYU Paris, Fall 2025</dd></div>
+    <div><dt>Tools</dt><dd>HTML, CSS, JavaScript, GitHub Pages, Canva, Adobe Express</dd></div>
+    <div><dt>Media</dt><dd>Narration, photography, video, collage</dd></div>
+  </dl>
+  <a class="start live-link" href="https://lav6879.github.io/TheForeignChapters/" target="_blank" rel="noopener">Visit the live site ↗</a>
+</header>
+
+<main id="main-content">
+  <figure class="case-media">
+    <img src="foreign-chapters/desktop.jpg" alt="The Mallorca chapter on desktop: a collage title, an audio narration player, and handwritten-style text wrapped around a photo taken from a plane window">
+    <figcaption>The Mallorca chapter on desktop. Each entry opens with a collage title and my voice narrating the trip.</figcaption>
+  </figure>
+
+  <section class="case-block">
+    <h2>The <em>idea</em></h2>
+    <div class="case-text">
+      <p>I’m a first-generation student, and I never expected to travel before getting a job. Studying abroad at NYU Paris was a semester of firsts: my first time in Europe, my first time living away from home, and my first solo trips.</p>
+      <p>I planned to keep a paper journal. Instead, I built a digital version of the “Adventure Book” from the movie <em>Up</em>, a place where people could walk alongside me through narration, photos, and video.</p>
+      <p class="pull">Travel strips away our adult routines and makes us navigate the world with a child’s curiosity again. This story is about that internal journey.</p>
+    </div>
+  </section>
+
+  <figure class="case-media">
+    <img src="foreign-chapters/titles.jpg" alt="Nine collage titles, one per city: Venice, Mallorca, Porto, Lisbon, Brussels, Copenhagen, Valencia, Madrid and Prague, each spelled in cut-out magazine letters" loading="lazy">
+    <figcaption>Nine chapters, nine hand-made collage titles, designed in Canva and cut out in Adobe Express.</figcaption>
+  </figure>
+
+  <section class="case-block">
+    <h2>Three ways to <em>listen</em></h2>
+    <div class="case-text">
+      <ul class="case-list">
+        <li><strong>Narration:</strong> every chapter begins with a recording of me telling the story, meant to play while you explore the page.</li>
+        <li><strong>Photography:</strong> all photos are my own, styled as polaroids, postcards, and film strips so the site feels like a scrapbook.</li>
+        <li><strong>Video:</strong> short clips for the moments a photo can’t hold, like a Lisbon sunset with live music.</li>
+      </ul>
+      <div class="case-audio">
+        <p class="eyebrow">Listen: Mallorca chapter narration</p>
+        <audio controls preload="none" src="foreign-chapters/mallorca-narration.mp3"></audio>
+      </div>
+    </div>
+  </section>
+
+  <figure class="case-media">
+    <img src="foreign-chapters/polaroids.jpg" alt="Four scrapbook-style polaroids: a yellow tram in Lisbon, a turquoise cove in Mallorca, seafood paella in Valencia, and a gelato over a Venice canal" loading="lazy">
+    <figcaption>Photos are edited into scrapbook pieces to keep the physical journal feeling on screen.</figcaption>
+  </figure>
+
+  <section class="case-block">
+    <h2>Design <em>tensions</em></h2>
+    <div class="case-text">
+      <p>I hadn’t coded in a while, so I rebuilt my skills from my old class notes while building the site from scratch with HTML and CSS. Three problems shaped the final design:</p>
+      <ul class="case-list">
+        <li><strong>Journal vs. responsive:</strong> my Canva layouts had free-flowing, organic text. Saving text as images would have kept that look but made it unreadable on phones and screen readers. I chose real, resizable text and used flexbox layouts and collage media to carry the journal feeling.</li>
+        <li><strong>Videos felt out of place:</strong> in my wireframes, plain video rectangles broke the scrapbook mood, so I worked them into the collage layouts, between text and polaroids, instead of leaving them as standalone windows.</li>
+        <li><strong>Navigation that scales:</strong> my first version had one menu tab per city, which would run out of room after about eight trips. I replaced it with a photo map you follow from city to city and a floating globe menu.</li>
+      </ul>
+    </div>
+  </section>
+
+  <figure class="case-media">
+    <video controls muted playsinline preload="metadata" poster="foreign-chapters/map-intro.jpg">
+      <source src="foreign-chapters/map-intro.mp4" type="video/mp4">
+    </video>
+    <figcaption>The homepage intro: an animated map of my route that starts in Paris.</figcaption>
+  </figure>
+
+  <div class="devices">
+    <figure>
+      <img src="foreign-chapters/tablet.jpg" alt="The homepage on a tablet, showing the Welcome collage and an introduction to the project" loading="lazy">
+      <figcaption>Tablet</figcaption>
+    </figure>
+    <figure>
+      <img src="foreign-chapters/phone.jpg" alt="The Porto chapter on a phone, with the collage title, narration player and a polaroid of a blue-tiled church" loading="lazy">
+      <figcaption>Phone</figcaption>
+    </figure>
+  </div>
+
+  <section class="case-block">
+    <h2>Revisiting <em>it</em></h2>
+    <div class="case-text">
+      <p>A year later, I came back to the site with fresh UX eyes and an accessibility lens from my Disability Studies minor:</p>
+      <ul class="case-list">
+        <li>Rebuilt the globe menu so it opens with a tap or keyboard, not just a mouse hover.</li>
+        <li>Made city names always visible on the map, since phones can’t hover.</li>
+        <li>Added previous and next chapter links so the story reads like a book.</li>
+        <li>Wrote descriptions for all 37 photos and fixed a broken link.</li>
+        <li>Compressed the videos from about 130 MB to 21 MB so pages load quickly on mobile data.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2>Still <em>writing</em></h2>
+    <div class="case-text">
+      <p>I named it <em>My Foreign Chapters</em> on purpose. My semester abroad is over, but the journal isn’t. I plan to keep adding chapters as I travel, both as a keepsake for myself and as an invitation for others to rediscover the whimsy in their own everyday worlds.</p>
+    </div>
+  </section>
+</main>
+
+<nav class="case-next" aria-label="More work">
+  <a href="../index.html#work">← Back to all work</a>
+</nav>
+
+<footer><p>© 2026 Leslie Vanegas. All rights reserved.</p></footer>
+<script src="../lightbox.js"></script>
+</body>
+</html>

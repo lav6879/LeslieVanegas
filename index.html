@@ -7,7 +7,23 @@
 <meta name="description" content="Leslie Vanegas is a creative technologist exploring how emerging technologies can make experiences more accessible, inclusive, and human.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<script>try{if(location.hash||sessionStorage.getItem("lv-intro-seen"))document.documentElement.classList.add("no-intro");else sessionStorage.setItem("lv-intro-seen","1");}catch(e){}</script>
+<script>
+/* Intro plays on a fresh visit or a reload. It's skipped when arriving from one of the
+   project pages (the "All work" link or the back button). */
+try{
+  var nav=performance.getEntriesByType("navigation")[0], type=nav?nav.type:"navigate";
+  var base=location.href.replace(/[#?].*$/,"").replace(/[^\/]*$/,"");
+  var fromProject=document.referrer.indexOf(base+"projects/")===0;
+  if(type!=="reload"&&(fromProject||type==="back_forward"&&document.referrer.indexOf(base)===0)){
+    document.documentElement.classList.add("no-intro");
+  }else{
+    if(location.hash)history.replaceState(null,"",location.pathname+location.search);
+    var top=function(){window.scrollTo(0,0);};
+    top();addEventListener("DOMContentLoaded",top);
+    addEventListener("load",function(){top();requestAnimationFrame(top);setTimeout(top,50);});
+  }
+}catch(e){}
+</script>
 <link rel="stylesheet" href="home.css">
 <link rel="stylesheet" href="intro.css">
 </head>
@@ -164,7 +180,7 @@ function handoff(){
       {duration:900,delay:i*60,easing:'cubic-bezier(.6,0,.2,1)',fill:'forwards'});
   });
 }
-function finish(){if(ended)return;ended=true;timers.forEach(clearTimeout);place();intro.classList.add('open','closing');spill.classList.add('open');
+function finish(){if(ended)return;ended=true;window.scrollTo(0,0);timers.forEach(clearTimeout);place();intro.classList.add('open','closing');spill.classList.add('open');
   requestAnimationFrame(()=>requestAnimationFrame(handoff));
   setTimeout(()=>{intro.classList.add('done');document.body.classList.remove('locked','intro-on');spill.remove();
     document.querySelectorAll('.fly-clone').forEach(c=>c.remove());},1150);}

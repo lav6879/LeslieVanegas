@@ -57,7 +57,7 @@ try{
 <main id="top">
   <section class="hero">
     <div class="hero-copy">
-      <h1 class="name"><span>Leslie</span><span>Vanegas</span></h1>
+      <h1 class="name"><span class="sr-only">Leslie Vanegas</span><span class="line" aria-hidden="true"><span class="ch" style="--i:0"><span>L</span></span><span class="ch" style="--i:1"><span>e</span></span><span class="ch" style="--i:2"><span>s</span></span><span class="ch" style="--i:3"><span>l</span></span><span class="ch" style="--i:4"><span>i</span></span><span class="ch" style="--i:5"><span>e</span></span></span><span class="line" aria-hidden="true"><span class="ch" style="--i:6"><span>V</span></span><span class="ch" style="--i:7"><span>a</span></span><span class="ch" style="--i:8"><span>n</span></span><span class="ch" style="--i:9"><span>e</span></span><span class="ch" style="--i:10"><span>g</span></span><span class="ch" style="--i:11"><span>a</span></span><span class="ch" style="--i:12"><span>s</span></span></span></h1>
       <p class="statement">I am a creative technologist exploring how emerging technologies can make experiences more accessible, inclusive, and human.</p>
       <p class="sub">Integrated Design &amp; Media + Disability Studies at NYU Tandon</p>
       <a class="btn" href="#work">See my work</a>
@@ -180,12 +180,12 @@ function handoff(){
       {duration:900,delay:i*60,easing:'cubic-bezier(.6,0,.2,1)',fill:'forwards'});
   });
 }
-function finish(){if(ended)return;ended=true;window.scrollTo(0,0);timers.forEach(clearTimeout);place();intro.classList.add('open','closing');spill.classList.add('open');
+function finish(){if(ended)return;ended=true;window.scrollTo(0,0);setTimeout(()=>{const n=document.querySelector('.name');n.classList.add('in');setTimeout(()=>n.classList.add('settled'),1700);},350);timers.forEach(clearTimeout);place();intro.classList.add('open','closing');spill.classList.add('open');
   requestAnimationFrame(()=>requestAnimationFrame(handoff));
   setTimeout(()=>{intro.classList.add('done');document.body.classList.remove('locked','intro-on');spill.remove();
     document.querySelectorAll('.fly-clone').forEach(c=>c.remove());},1150);}
 const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(reduce||document.documentElement.classList.contains('no-intro')){intro.classList.add('done');spill.remove();document.body.classList.remove('locked','intro-on');}
+if(reduce||document.documentElement.classList.contains('no-intro')){const n=document.querySelector('.name');n.classList.add('in');setTimeout(()=>n.classList.add('settled'),reduce?0:1700);intro.classList.add('done');spill.remove();document.body.classList.remove('locked','intro-on');}
 else{
   document.documentElement.classList.add('has-intro');
   requestAnimationFrame(()=>intro.classList.add('play'));
@@ -207,6 +207,30 @@ document.querySelectorAll('.hero .obj').forEach((o,i)=>{
   o.addEventListener('pointerup',up);o.addEventListener('pointercancel',up);
   o.addEventListener('click',e=>{if(moved){e.preventDefault();moved=false;}});
 });
+</script>
+
+<script>
+/* Name: letters near the pointer thin from heavy (900) to hairline (400). */
+(function(){
+  var name=document.querySelector('.name'); if(!name)return;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+  var chs=[].slice.call(name.querySelectorAll('.ch>span')), cur=chs.map(function(){return 900;}), tgt=cur.slice(), mx=-1e4,my=-1e4, raf=0;
+  function tick(){
+    var still=true;
+    chs.forEach(function(c,i){
+      var r=c.getBoundingClientRect(), d=Math.hypot(mx-(r.left+r.width/2),my-(r.top+r.height/2)), R=r.height*1.6;
+      tgt[i]=d<R?400+500*Math.pow(d/R,1.4):900;
+      cur[i]+=(tgt[i]-cur[i])*.18;
+      if(Math.abs(tgt[i]-cur[i])>.5)still=false;
+      c.style.fontVariationSettings='"wght" '+cur[i].toFixed(1);
+    });
+    raf=still?0:requestAnimationFrame(tick);
+  }
+  function go(){if(!raf)raf=requestAnimationFrame(tick);}
+  addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY;go();},{passive:true});
+  document.addEventListener('pointerleave',function(){mx=my=-1e4;go();});
+  addEventListener('scroll',go,{passive:true});
+})();
 </script>
 </body>
 </html>

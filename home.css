@@ -111,3 +111,52 @@ body.intro-on .hero .obj{visibility:hidden}
 .hint{transition:opacity .6s .4s}
 body.intro-on .hint{opacity:0}
 .name.settled .ch{overflow:visible}
+
+/* ---- Bold hero: the intro's portal carries on into the page ---- */
+.hero{position:relative;color:var(--cream);
+  border-image:radial-gradient(ellipse 55% 70% at 72% 52%,#6b0d3a 0%,#470024 30%,#3c183c 62%,#24101f 100%) fill 0//0 100vw}
+.hero::before{content:"";position:absolute;z-index:-1;pointer-events:none;inset:0 calc(50% - 50vw);
+  background:repeating-radial-gradient(circle at 72% 52%,transparent 0 46px,rgba(249,236,229,.05) 46px 47px);
+  -webkit-mask:radial-gradient(circle at 72% 52%,#000 0,transparent 62%);mask:radial-gradient(circle at 72% 52%,#000 0,transparent 62%)}
+.hero{isolation:isolate}
+.name{color:var(--cream);text-shadow:0 .04em .12em rgba(0,0,0,.25)}
+.name .line+.line{color:var(--teal)}
+.name .line::after{background:var(--teal)}
+.name .line+.line::after{background:var(--cream)}
+.name.fly .ch{overflow:visible}
+.name.fly .ch>span{transform:none;transition:none}
+.name.fly.in .line::after{transition-delay:1.05s}
+.name.fly.in .line+.line::after{transition-delay:1.4s}
+.statement{color:var(--cream)}
+.sub{color:var(--tan)}
+.hero .btn{background:var(--cream);color:var(--plum)}
+.hero .btn:hover{background:var(--teal)}
+.hero :focus-visible{outline-color:var(--cream)}
+.obj{color:var(--cream)}
+.obj svg{filter:drop-shadow(0 8px 12px rgba(0,0,0,.45))}
+.obj:hover svg,.obj:focus-visible svg{filter:drop-shadow(0 14px 18px rgba(0,0,0,.5))}
+.obj .tag{color:var(--cream);text-decoration-color:var(--teal)}
+.hint{color:var(--tan)}
+.hero::after{content:"";position:absolute;left:calc(50% - 50vw);right:calc(50% - 50vw);bottom:10px;height:2px;pointer-events:none;
+  background:repeating-linear-gradient(90deg,var(--teal) 0 14px,transparent 14px 24px);opacity:.7}
+
+/* ---- Sphere logo ---- */
+.logo{display:inline-flex;align-items:center;gap:.6rem}
+.logo i{width:24px;height:24px;flex:none;border-radius:50%;background:radial-gradient(circle at 34% 30%,#f9ece5 0,#a9ded8 14%,#6b0d3a 50%,#3c183c 80%,#1c1018);box-shadow:0 2px 6px rgba(28,16,24,.3);transition:transform .6s cubic-bezier(.3,1.5,.5,1)}
+.logo:hover i{transform:rotate(180deg) scale(1.12)}
+
+/* ---- Button for the dot of the i ---- */
+.has-dot{position:relative}
+.has-dot .dot{position:absolute;left:50%;width:.24em;height:.24em;margin-left:-.12em;bottom:.66em;filter:drop-shadow(0 .02em .03em rgba(0,0,0,.35))}
+.name .has-dot .dot{transition:transform .6s cubic-bezier(.3,1.5,.5,1)}
+.name:hover .has-dot .dot{transform:rotate(180deg)}
+
+/* ---- Name: outlined echo instead of underlines ---- */
+.name .line::after{display:none}
+.name .ch>span{position:relative}
+.name .ch>span::before{content:attr(data-c);position:absolute;left:0;top:0;z-index:-1;color:transparent;-webkit-text-stroke:.008em var(--teal);
+  opacity:0;transform:none;transition:transform 1.1s cubic-bezier(.2,.8,.2,1),opacity .6s}
+.name .line+.line .ch>span::before{-webkit-text-stroke-color:var(--cream)}
+.name.settled .ch>span::before{opacity:1;transform:translate(calc(.028em + var(--px,0)*.03em),calc(.026em + var(--py,0)*.025em))}
+@media (prefers-reduced-motion:reduce){.name .ch>span::before{transition:none}}
+.name .ch>span::before{font-variation-settings:inherit;font-weight:inherit}

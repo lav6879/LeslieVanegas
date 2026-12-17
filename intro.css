@@ -109,3 +109,7 @@ body.locked{overflow:hidden;height:100vh}
 .no-intro body.locked{overflow:visible;height:auto}
 .no-intro body.intro-on .hero .obj{visibility:visible}
 .no-intro body.intro-on .hint{opacity:1}
+/* the i's dot is a sewing button that pops on after the name appears */
+.intro-name .dot{transform:scale(0) rotate(-220deg);transition:transform .75s cubic-bezier(.3,1.7,.5,1) calc(.45s + 15*45ms + .2s)}
+#intro.play .intro-name .dot{transform:none}
+@media (prefers-reduced-motion:reduce){.intro-name .dot{transform:none;transition:none}}

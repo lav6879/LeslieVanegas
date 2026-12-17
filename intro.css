@@ -113,3 +113,6 @@ body.locked{overflow:hidden;height:100vh}
 .intro-name .dot{transform:scale(0) rotate(-220deg);transition:transform .75s cubic-bezier(.3,1.7,.5,1) calc(.45s + 15*45ms + .2s)}
 #intro.play .intro-name .dot{transform:none}
 @media (prefers-reduced-motion:reduce){.intro-name .dot{transform:none;transition:none}}
+.fly-item[data-target="o-remote"] .fly-obj{width:clamp(26px,2.8vw,38px)}
+.fly-item[data-target="o-record"] .fly-obj{width:clamp(56px,6vw,82px)}
+@media (max-width:640px){.fly-item[data-target="o-remote"] .fly-obj{width:20px}.fly-item[data-target="o-record"] .fly-obj{width:38px}}

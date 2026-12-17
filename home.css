@@ -111,3 +111,29 @@ body.intro-on .hero .obj{visibility:hidden}
 .hint{transition:opacity .6s .4s}
 body.intro-on .hint{opacity:0}
 .name.settled .ch{overflow:visible}
+
+/* ---- Bold hero: the intro's portal carries on into the page ---- */
+.hero{position:relative;color:var(--cream);
+  border-image:radial-gradient(ellipse 55% 70% at 72% 52%,#6b0d3a 0%,#470024 30%,#3c183c 62%,#24101f 100%) fill 0//0 100vw}
+.hero::before{content:"";position:absolute;z-index:-1;pointer-events:none;inset:0 calc(50% - 50vw);
+  background:repeating-radial-gradient(circle at 72% 52%,transparent 0 46px,rgba(249,236,229,.05) 46px 47px);
+  -webkit-mask:radial-gradient(circle at 72% 52%,#000 0,transparent 62%);mask:radial-gradient(circle at 72% 52%,#000 0,transparent 62%)}
+.hero{isolation:isolate}
+.name{color:var(--cream);text-shadow:0 .04em .12em rgba(0,0,0,.25)}
+.name .line+.line{color:var(--teal)}
+.name .line::after{background:var(--teal)}
+.name .line+.line::after{background:var(--cream)}
+.name.fly .ch{overflow:visible}
+.name.fly .ch>span{transform:none;transition:none}
+.name.fly.in .line::after{transition-delay:1.05s}
+.name.fly.in .line+.line::after{transition-delay:1.4s}
+.statement{color:var(--cream)}
+.sub{color:var(--tan)}
+.hero .btn{background:var(--cream);color:var(--plum)}
+.hero .btn:hover{background:var(--teal)}
+.hero :focus-visible{outline-color:var(--cream)}
+.obj{color:var(--cream)}
+.obj svg{filter:drop-shadow(0 8px 12px rgba(0,0,0,.45))}
+.obj:hover svg,.obj:focus-visible svg{filter:drop-shadow(0 14px 18px rgba(0,0,0,.5))}
+.obj .tag{color:var(--cream);text-decoration-color:var(--teal)}
+.hint{color:var(--tan)}

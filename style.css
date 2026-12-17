@@ -328,3 +328,4 @@ body.paused *{animation-play-state:paused!important}
 .case-nav .back{font:.78rem var(--type);letter-spacing:0;text-transform:none;color:var(--plum)}
 .case-sub{font:italic 400 clamp(1.3rem,2vw,1.65rem)/1.35 var(--serif)}
 .pull{font:italic 400 clamp(1.4rem,2.4vw,1.8rem)/1.35 var(--serif)!important}
+.case-nav .logo{font:400 1.2rem "Special Elite","Courier Prime","Courier New",monospace}

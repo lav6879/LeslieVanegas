@@ -116,3 +116,5 @@ body.locked{overflow:hidden;height:100vh}
 .fly-item[data-target="o-remote"] .fly-obj{width:clamp(26px,2.8vw,38px)}
 .fly-item[data-target="o-record"] .fly-obj{width:clamp(56px,6vw,82px)}
 @media (max-width:640px){.fly-item[data-target="o-remote"] .fly-obj{width:20px}.fly-item[data-target="o-record"] .fly-obj{width:38px}}
+.intro-name{font-family:"Special Elite","Courier Prime","Courier New",monospace;font-weight:400;letter-spacing:0}
+.intro-name .has-dot .dot{bottom:.68em}

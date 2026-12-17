@@ -30,7 +30,7 @@ img{max-width:100%;display:block}
 .btn:hover{background:var(--wine)}
 
 /* interactive project objects */
-.objects{position:relative;height:min(62vh,560px)}
+.objects{position:relative;height:clamp(460px,64vh,580px)}
 .obj{position:absolute;display:block;text-decoration:none;color:var(--ink);cursor:grab;touch-action:none;user-select:none;-webkit-user-drag:none;
   transform:translate(var(--dx,0px),var(--dy,0px)) rotate(var(--rot,0deg));transition:scale .3s cubic-bezier(.3,1.5,.5,1);
   animation:land .7s cubic-bezier(.2,.9,.3,1.2) both}
@@ -44,8 +44,8 @@ img{max-width:100%;display:block}
 .obj:hover .tag::after,.obj:focus-visible .tag::after{opacity:1}
 .o-key .tag,.o-fortune .tag{margin-left:100%;translate:-100% 0;text-align:right}
 .o-ticket{--rot:-4deg;width:clamp(120px,14vw,180px);left:4%;top:6%}
-.o-key{--rot:8deg;width:clamp(70px,8vw,105px);right:10%;top:2%}
-.o-horse{--rot:2deg;width:clamp(100px,11vw,150px);left:16%;bottom:6%}
+.o-key{--rot:8deg;width:clamp(64px,7vw,95px);right:8%;top:0}
+.o-horse{--rot:2deg;width:clamp(96px,10vw,140px);left:10%;bottom:4%}
 .o-fortune{--rot:-3deg;width:clamp(120px,13vw,175px);right:4%;bottom:10%}
 .hint{position:absolute;left:0;right:0;bottom:-1.8rem;text-align:center;font:.7rem var(--type);color:rgba(28,16,24,.55)}
 

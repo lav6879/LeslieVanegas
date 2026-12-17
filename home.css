@@ -137,3 +137,5 @@ body.intro-on .hint{opacity:0}
 .obj:hover svg,.obj:focus-visible svg{filter:drop-shadow(0 14px 18px rgba(0,0,0,.5))}
 .obj .tag{color:var(--cream);text-decoration-color:var(--teal)}
 .hint{color:var(--tan)}
+.hero::after{content:"";position:absolute;left:calc(50% - 50vw);right:calc(50% - 50vw);bottom:10px;height:2px;pointer-events:none;
+  background:repeating-linear-gradient(90deg,var(--teal) 0 14px,transparent 14px 24px);opacity:.7}

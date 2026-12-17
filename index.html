@@ -7,6 +7,7 @@
 <meta name="description" content="Leslie Vanegas is a creative technologist exploring how emerging technologies can make experiences more accessible, inclusive, and human.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<script>try{if(location.hash||sessionStorage.getItem("lv-intro-seen"))document.documentElement.classList.add("no-intro");else sessionStorage.setItem("lv-intro-seen","1");}catch(e){}</script>
 <link rel="stylesheet" href="home.css">
 <link rel="stylesheet" href="intro.css">
 </head>
@@ -150,7 +151,7 @@ function finish(){if(ended)return;ended=true;timers.forEach(clearTimeout);place(
   setTimeout(()=>{intro.classList.add('done');document.body.classList.remove('locked','intro-on');spill.remove();
     document.querySelectorAll('.fly-clone').forEach(c=>c.remove());},1150);}
 const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(reduce){intro.classList.add('done');spill.remove();document.body.classList.remove('locked','intro-on');}
+if(reduce||document.documentElement.classList.contains('no-intro')){intro.classList.add('done');spill.remove();document.body.classList.remove('locked','intro-on');}
 else{
   document.documentElement.classList.add('has-intro');
   requestAnimationFrame(()=>intro.classList.add('play'));

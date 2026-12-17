@@ -103,3 +103,9 @@ body.locked{overflow:hidden;height:100vh}
   #spill.open .fly-item{transform:translate(calc(-50% + var(--mx)),calc(-50% + var(--my))) scale(1) rotate(var(--r))}
 }
 
+
+/* returning visitors (same session) or deep links skip the intro */
+.no-intro #intro,.no-intro #spill{display:none}
+.no-intro body.locked{overflow:visible;height:auto}
+.no-intro body.intro-on .hero .obj{visibility:visible}
+.no-intro body.intro-on .hint{opacity:1}

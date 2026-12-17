@@ -321,3 +321,10 @@ body.paused *{animation-play-state:paused!important}
 .case-media video{width:100%;display:block;background:#5b5b5b}
 .case-note{max-width:760px;margin:0 auto 4rem;padding:0 2rem;font-size:.75rem;opacity:.75;text-align:center}
 @media (max-width:768px){.phones{grid-template-columns:repeat(2,1fr)}}
+
+/* Type treatment matched to the homepage */
+.case-nav .logo{font:700 1.2rem var(--serif);color:var(--plum);gap:.6rem}
+.case-nav .logo i{width:24px;height:24px;box-shadow:0 2px 6px rgba(28,16,24,.3)}
+.case-nav .back{font:.78rem var(--type);letter-spacing:0;text-transform:none;color:var(--plum)}
+.case-sub{font:italic 400 clamp(1.3rem,2vw,1.65rem)/1.35 var(--serif)}
+.pull{font:italic 400 clamp(1.4rem,2.4vw,1.8rem)/1.35 var(--serif)!important}

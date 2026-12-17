@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netflix Watch Together | Leslie Vanegas</title>
+<meta name="description" content="A team UX concept for Netflix that helps groups decide what to watch faster, then gives everyone a remote to save scenes and talk about them after.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="case">
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<nav class="case-nav" aria-label="Primary Navigation">
+  <a href="../index.html#top" class="logo"><i></i>LV</a>
+  <a href="../index.html#work" class="back">← All work</a>
+</nav>
+
+<header class="case-hero">
+  <p class="eyebrow">UX research · Interaction design · Usability testing</p>
+  <h1>Netflix <em>Watch Together</em></h1>
+  <p class="case-sub">Helping groups stop scrolling, agree on something to watch, and talk about it after.</p>
+  <dl class="case-facts">
+    <div><dt>Team</dt><dd>Leslie Vanegas, Jinho Yang, Marc Andre Lam</dd></div>
+    <div><dt>Course</dt><dd>UX Design, Fall 2026</dd></div>
+    <div><dt>Tools</dt><dd>Figma, FigJam, Figma Slides</dd></div>
+    <div><dt>Platforms</dt><dd>Smart TV, iOS app, mobile web</dd></div>
+  </dl>
+  <a class="start live-link" href="https://watch-together-prototype.vercel.app/" target="_blank" rel="noopener">Try the prototype ↗</a>
+</header>
+
+<main id="main-content">
+  <figure class="case-media">
+    <img src="netflix/tv-hub.jpg" alt="Netflix TV interface with a new Together tab. The Watch Together page lists three benefits, Decide faster, A remote in every hand, and Pin scenes revisit after, next to four profile moods blending into a shortlist of three titles">
+    <figcaption>Watch Together lives in its own tab on the TV: everyone’s tastes blend into a shortlist of three.</figcaption>
+  </figure>
+
+  <section class="case-block">
+    <h2>The <em>problem</em></h2>
+    <div class="case-text">
+      <p>Picture this: your friends or family are gathered to watch something. Nobody knows what, so you turn on the TV and scroll. Eventually the group gets tired of scrolling and gives up. Streaming gives us endless choice, but that choice becomes overwhelming the moment more than one person has to agree.</p>
+      <p class="pull">People watching together need a low-effort way to find something everyone is willing to watch.</p>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2>What the research <em>showed</em></h2>
+    <div class="case-text">
+      <p>We studied how Netflix, MUBI, Letterboxd, I Like Movies, and Teleparty handle people who don’t know what to watch, then interviewed 9 participants aged 20 to 53, focusing on nights when nobody already had something in mind.</p>
+      <ul class="case-list">
+        <li><strong>4 of 9</strong> said group disagreement or uncertainty made choosing take longer.</li>
+        <li><strong>7 of 9</strong> rarely use a saved list, or don’t have one.</li>
+        <li><strong>5 of 9</strong> reported bad recommendations, wrong labels, or being let down by highly rated titles.</li>
+      </ul>
+      <p>Secondary research matched: 30% of people say choosing has taken longer than the watching itself, 45% call streaming “overwhelming” (Nielsen Gracenote), and browsing time rises 23% with multiple people or a partner (Roku). We designed for Netflix because it was the platform our interviewees mentioned most, and because its recent push into live events and games shows it’s investing in shared experiences.</p>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2>How it <em>works</em></h2>
+    <div class="case-text">
+      <ol class="case-list">
+        <li><strong>Start a session.</strong> The host opens the Together tab; friends join by scanning a QR code, in the app or in a mobile browser without an account.</li>
+        <li><strong>Set the vibe.</strong> A quick questionnaire captures who’s watching and the mood of the night.</li>
+        <li><strong>Swipe on 10.</strong> Everyone swipes on their own phone: Yes, Maybe, No, or one “Love it” with a short pitch.</li>
+        <li><strong>Pick from 3.</strong> The TV shows a shortlist of three, with everyone’s pitches. Majority wins; ties get a revote.</li>
+        <li><strong>A remote in every hand.</strong> The host controls playback, and anyone can save a scene to revisit together after.</li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="phones">
+    <figure><img src="netflix/m-home.jpg" alt="Netflix mobile home screen with a Watch Together card at the top and a Together tab in the bottom navigation" loading="lazy"><figcaption>Entry point</figcaption></figure>
+    <figure><img src="netflix/m-questionnaire.jpg" alt="Questionnaire screen 1 of 3 titled Who's joining tonight, with chips for who's watching, movie or show, and ages" loading="lazy"><figcaption>Set the vibe</figcaption></figure>
+    <figure><img src="netflix/m-swipe.jpg" alt="Swipe card 1 of 10 for Nobody Wants This, showing cast, creator, mood tags, and red No, orange Maybe and green Yes buttons above a Love it button" loading="lazy"><figcaption>Swipe on 10</figcaption></figure>
+    <figure><img src="netflix/m-pick.jpg" alt="Shortlist screen titled Pick your favorite, with three titles, how many people want each, and each person's one-line pitch" loading="lazy"><figcaption>Pick from 3</figcaption></figure>
+  </div>
+
+  <figure class="case-media">
+    <img src="netflix/tv-shortlist.jpg" alt="TV screen titled Your shortlist with three title cards, each showing votes and a quote, and four profiles below marked Picked or Choosing" loading="lazy">
+    <figcaption>The shared shortlist on the TV, with everyone’s pitch and who has picked so far.</figcaption>
+  </figure>
+
+  <section class="case-block">
+    <h2>How it <em>evolved</em></h2>
+    <div class="case-text">
+      <p>We started with swiping until the whole group matched on one title, but feedback told us locking everyone into a single match felt too restrictive. We added a shortlist and vote instead. Further feedback moved Watch Together off the start screen and into its own tab in the Netflix navigation, so it reads as a new feature rather than another profile.</p>
+    </div>
+  </section>
+
+  <div class="feature-grid">
+    <figure>
+      <img src="netflix/first-iterations.jpg" alt="Slide showing the first iteration: a TV join screen with a QR code and phone screens for swiping, a no perfect match state, and a match screen" loading="lazy">
+      <figcaption><span>01</span> <strong>First iteration.</strong> Swipe until everyone matches on one title.</figcaption>
+    </figure>
+    <figure>
+      <img src="netflix/further-iterating.jpg" alt="Slide showing the second iteration: Watch Together on its own TV page, a TV shortlist, and a phone shortlist screen" loading="lazy">
+      <figcaption><span>02</span> <strong>Second iteration.</strong> Its own tab, plus a shortlist and vote.</figcaption>
+    </figure>
+  </div>
+
+  <section class="case-block">
+    <h2>Testing &amp; <em>changes</em></h2>
+    <div class="case-text">
+      <p>We ran moderated tests with 6 participants, using a clickable prototype on a phone and the TV screen mirrored from a laptop, across three scenarios: the host, a guest with the app, and a guest in a browser without a membership.</p>
+      <ul class="case-list">
+        <li><strong>Swipe buttons:</strong> all three were the same color, so people tapped the wrong one. Yes, Maybe and No now each have their own color.</li>
+        <li><strong>More context:</strong> testers asked “Who’s the director?” and “Who’s in this?” Cards now show cast, director, and country.</li>
+        <li><strong>Clearer wording:</strong> a negatively framed “Not tonight” question became “Okay with these tonight?”</li>
+        <li><strong>Less disruption:</strong> a vote to request a break during playback felt unnecessary (“Why vote?”). Now the group just talks it out, and the host can pause anytime.</li>
+        <li><strong>Simpler debrief:</strong> a bracket for voting on the best saved scene felt “too mechanical” and “time consuming.” It became an optional debrief where saved scenes replay on the TV.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="phones phones-2">
+    <figure><img src="netflix/m-remote.jpg" alt="Master remote screen for the host showing the four profiles, now playing Into the Night with saved scene markers on the progress bar, playback controls, Save scene and End episode" loading="lazy"><figcaption>The host’s remote</figcaption></figure>
+    <figure><img src="netflix/m-saved.jpg" alt="Saved scenes tab listing The cockpit standoff saved by Lilah and The cabin reveal saved by Bert, with an Episode recap button" loading="lazy"><figcaption>Saved scenes</figcaption></figure>
+  </div>
+
+  <section class="case-block">
+    <h2>What I <em>learned</em></h2>
+    <div class="case-text">
+      <p>Testing with a wide range of people was the most valuable part of this project. Many testers had strong opinions, and those opinions shaped almost every revision. Our team also learned that deciding what to leave out matters as much as what goes in: ideas like pulling in TikTok clips or a meme maker were cut because of copyright limits and because they distracted from the core goal.</p>
+      <p>With more time, we would test the final version over a full movie or episode, and look more closely at how groups talk about what they watched afterward.</p>
+    </div>
+  </section>
+
+  <p class="case-note">A student concept project. Not affiliated with or endorsed by Netflix.</p>
+</main>
+
+<nav class="case-next" aria-label="More work">
+  <a href="../index.html#work">← Back to all work</a>
+</nav>
+
+<footer><p>© 2026 Leslie Vanegas. All rights reserved.</p></footer>
+<script src="../lightbox.js"></script>
+</body>
+</html>

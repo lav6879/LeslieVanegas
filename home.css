@@ -159,3 +159,4 @@ body.intro-on .hint{opacity:0}
 .name .line+.line .ch>span::before{-webkit-text-stroke-color:var(--cream)}
 .name.settled .ch>span::before{opacity:1;transform:translate(calc(.028em + var(--px,0)*.03em),calc(.026em + var(--py,0)*.025em))}
 @media (prefers-reduced-motion:reduce){.name .ch>span::before{transition:none}}
+.name .ch>span::before{font-variation-settings:inherit;font-weight:inherit}

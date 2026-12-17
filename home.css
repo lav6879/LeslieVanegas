@@ -165,3 +165,10 @@ body.intro-on .hint{opacity:0}
 /* spinning record on hover */
 .o-record svg{transition:transform 1.2s cubic-bezier(.3,.8,.3,1),filter .3s}
 .o-record:hover svg{transform:rotate(200deg)}
+
+/* ---- Name in Special Elite (matches the original business cards) ---- */
+:root{--name:"Special Elite","Courier Prime","Courier New",monospace}
+.name{font:400 clamp(4rem,10vw,9rem)/.9 var(--name);letter-spacing:-.01em}
+.name .line+.line{font-style:normal;margin-left:.45em}
+.name .has-dot .dot{bottom:.7em}
+.logo{font:400 1.2rem var(--name)}

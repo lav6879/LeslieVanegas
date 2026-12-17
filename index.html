@@ -6,7 +6,7 @@
 <title>Leslie Vanegas | Designer · Storyteller · Creative Technologist</title>
 <meta name="description" content="Leslie Vanegas is a creative technologist exploring how emerging technologies can make experiences more accessible, inclusive, and human.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap" rel="stylesheet">
 <script>
 /* Intro plays on a fresh visit or a reload. It's skipped when arriving from one of the
    project pages (the "All work" link or the back button). */
@@ -222,19 +222,19 @@ document.querySelectorAll('.hero .obj').forEach((o,i)=>{
 </script>
 
 <script>
-/* Name: letters near the pointer thin from heavy (900) to hairline (400). */
+/* Name: letters near the pointer smudge like fresh typewriter ink. */
 (function(){
   var name=document.querySelector('.name'); if(!name)return;
   if(matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
-  var chs=[].slice.call(name.querySelectorAll('.ch>span')), cur=chs.map(function(){return 900;}), tgt=cur.slice(), mx=-1e4,my=-1e4, raf=0;
+  var chs=[].slice.call(name.querySelectorAll('.ch>span')), cur=chs.map(function(){return 0;}), tgt=cur.slice(), mx=-1e4,my=-1e4, raf=0;
   function tick(){
     var still=true;
     chs.forEach(function(c,i){
       var r=c.getBoundingClientRect(), d=Math.hypot(mx-(r.left+r.width/2),my-(r.top+r.height/2)), R=r.height*1.6;
-      tgt[i]=d<R?400+500*Math.pow(d/R,1.4):900;
+      tgt[i]=d<R?Math.pow(1-d/R,1.2):0;
       cur[i]+=(tgt[i]-cur[i])*.18;
-      if(Math.abs(tgt[i]-cur[i])>.5)still=false;
-      c.style.fontVariationSettings='"wght" '+cur[i].toFixed(1);
+      if(Math.abs(tgt[i]-cur[i])>.002)still=false;
+      var t=cur[i];c.style.filter=t>.01?'blur('+(t*2.6).toFixed(2)+'px) opacity('+(1-t*.35).toFixed(3)+')':'';c.style.translate=t>.01?(t*.04).toFixed(3)+'em '+(t*.03).toFixed(3)+'em':'';
     });
     raf=still?0:requestAnimationFrame(tick);
   }

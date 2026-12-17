@@ -78,8 +78,9 @@ h2 em{color:var(--wine);font-style:italic}
 #about{display:grid;grid-template-columns:220px 1fr;gap:clamp(2rem,5vw,4rem);max-width:1000px;margin:0 auto;align-items:start}
 .headshot{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
 #about p{margin-bottom:1.1rem;max-width:62ch}
-.skills{font:.78rem/1.9 var(--type);color:rgba(28,16,24,.8)}
-.skills span{display:inline-block;min-width:6.5rem;color:var(--wine)}
+.skills{display:grid;grid-template-columns:6.5rem 1fr;gap:.35rem 0;margin:0;font:.78rem/1.9 var(--type);color:rgba(28,16,24,.8)}
+.skills dt{color:var(--wine)}
+.skills dd{margin:0}
 
 #contact{background:var(--plum);color:var(--cream);text-align:center}
 #contact h2{color:var(--cream)}
@@ -172,3 +173,5 @@ body.intro-on .hint{opacity:0}
 .name .line+.line{font-style:normal;margin-left:.45em}
 .name .has-dot .dot{bottom:.7em}
 .logo{font:400 1.2rem var(--name)}
+.skills dd span{white-space:nowrap}
+.skills dd span:not(:last-child)::after{content:" ·"}

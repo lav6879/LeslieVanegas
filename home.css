@@ -1,11 +1,11 @@
 /* Calm preview: cream base, plum text, wine accents, teal only for focus and small highlights */
 :root{
   --plum:#3c183c; --wine:#470024; --cream:#f9ece5; --paper:#efddd3; --tan:#d8c2b8; --ink:#1c1018; --teal:#a9ded8;
-  --sans:"Archivo","Helvetica Neue",Arial,sans-serif; --type:"Special Elite","Courier New",monospace;
+  --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif; --type:"Courier Prime","Courier New",monospace;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--cream);color:var(--ink);font:400 1.05rem/1.65 var(--sans)}
+body{background:var(--cream);color:var(--ink);font:400 1rem/1.7 var(--type)}
 a{color:inherit}
 img{max-width:100%;display:block}
 :focus-visible{outline:3px solid var(--plum);outline-offset:3px;box-shadow:0 0 0 6px var(--teal);border-radius:2px}
@@ -14,17 +14,17 @@ img{max-width:100%;display:block}
 
 /* header */
 .top{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem clamp(1.2rem,5vw,4rem);background:rgba(249,236,229,.92);backdrop-filter:blur(6px);border-bottom:1px solid rgba(60,24,60,.1)}
-.logo{font:400 1.15rem var(--type);text-decoration:none;color:var(--plum)}
+.logo{font:700 1.2rem var(--serif);text-decoration:none;color:var(--plum)}
 .top nav{display:flex;gap:clamp(.9rem,2.5vw,2rem)}
 .top nav a{font:.78rem var(--type);text-decoration:none;color:var(--plum);padding:.3rem 0;border-bottom:1px solid transparent}
 .top nav a:hover{border-color:var(--wine)}
 
 /* hero */
 .hero{display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:center;min-height:calc(100vh - 64px);padding:3rem clamp(1.2rem,5vw,4rem) 4rem;max-width:1300px;margin:0 auto}
-.name{font:400 clamp(3.8rem,9vw,8.2rem)/.92 var(--type);color:var(--ink);letter-spacing:-.02em}
+.name{font:900 clamp(4rem,9.5vw,8.6rem)/.9 var(--serif);color:var(--ink);letter-spacing:-.025em}
 .name span{display:table;padding-bottom:.04em;border-bottom:.065em solid var(--wine)}
-.name span+span{margin:.14em 0 0 .9em;color:var(--wine)}
-.statement{margin-top:2rem;max-width:32ch;font-size:clamp(1.2rem,1.8vw,1.45rem);font-weight:500;line-height:1.4;color:var(--plum)}
+.name span+span{margin:.12em 0 0 .8em;color:var(--wine);font-style:italic}
+.statement{margin-top:2rem;max-width:30ch;font:italic 400 clamp(1.3rem,2vw,1.65rem)/1.35 var(--serif);color:var(--plum)}
 .sub{margin-top:.9rem;font:.8rem/1.5 var(--type);color:rgba(28,16,24,.7)}
 .btn{display:inline-block;margin-top:1.8rem;padding:.75rem 1.3rem;background:var(--plum);color:var(--cream);text-decoration:none;font:.8rem var(--type);border-radius:2px;transition:background .2s}
 .btn:hover{background:var(--wine)}
@@ -51,8 +51,8 @@ img{max-width:100%;display:block}
 
 /* sections */
 section{padding:clamp(4rem,9vw,7rem) clamp(1.2rem,5vw,4rem)}
-h2{font:800 clamp(2rem,4.2vw,3.2rem)/1.05 var(--sans);letter-spacing:-.025em;color:var(--plum);margin-bottom:2rem}
-h2 em{color:var(--wine);font-style:normal}
+h2{font:900 clamp(2.2rem,4.6vw,3.6rem)/1 var(--serif);letter-spacing:-.02em;color:var(--plum);margin-bottom:2rem}
+h2 em{color:var(--wine);font-style:italic}
 #work{background:var(--paper)}
 #work h2,.cards{max-width:1200px;margin-left:auto;margin-right:auto}
 .cards{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1.5rem,3vw,2.5rem)}
@@ -61,7 +61,7 @@ h2 em{color:var(--wine);font-style:normal}
 .card-img img{width:100%;height:100%;object-fit:cover;transition:scale .5s ease}
 .card a:hover .card-img img{scale:1.03}
 .card-meta{display:block;margin-top:1rem;font:.72rem var(--type);color:rgba(28,16,24,.65)}
-.card h3{font:800 1.45rem/1.2 var(--sans);letter-spacing:-.015em;color:var(--plum);margin-top:.3rem}
+.card h3{font:700 1.6rem/1.15 var(--serif);letter-spacing:-.01em;color:var(--plum);margin-top:.3rem}
 .card p{margin-top:.4rem;max-width:46ch}
 .card-link{display:inline-block;margin-top:.6rem;font:.75rem var(--type);color:var(--wine);border-bottom:1px solid currentColor}
 
@@ -73,7 +73,7 @@ h2 em{color:var(--wine);font-style:normal}
 
 #contact{background:var(--plum);color:var(--cream);text-align:center}
 #contact h2{color:var(--cream)}
-#contact h2 em{color:var(--teal);font-style:normal}
+#contact h2 em{color:var(--teal);font-style:italic}
 .kicker{font:.8rem var(--type);color:var(--tan);margin-bottom:.8rem}
 .contact-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1.2rem 1.8rem}
 .contact-links a{font:.8rem var(--type);text-decoration:none;border-bottom:1px solid rgba(249,236,229,.5)}

@@ -110,3 +110,4 @@ body.intro-on .hero .obj{visibility:hidden}
 .has-intro .obj{animation:none}
 .hint{transition:opacity .6s .4s}
 body.intro-on .hint{opacity:0}
+.name.settled .ch{overflow:visible}

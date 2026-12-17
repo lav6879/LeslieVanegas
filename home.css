@@ -52,11 +52,11 @@ img{max-width:100%;display:block}
 .obj:hover .tag::after,.obj:focus-visible .tag::after{opacity:1}
 .obj .tag{margin-left:50%;translate:-50% 0;text-align:center}
 .o-ticket{--rot:-4deg;width:clamp(120px,12vw,160px);left:7%;top:2%}
-.o-key{--rot:6deg;width:clamp(56px,5.5vw,76px);right:16%;top:0}
-.o-remote{--rot:-8deg;width:clamp(36px,3.6vw,50px);left:22%;top:37%}
-.o-record{--rot:0deg;width:clamp(96px,9.5vw,128px);right:8%;top:35%}
-.o-horse{--rot:3deg;width:clamp(72px,7vw,96px);left:12%;bottom:3%}
-.o-fortune{--rot:-4deg;width:clamp(84px,8.5vw,112px);right:14%;bottom:4%}
+.o-remote{--rot:8deg;width:clamp(36px,3.6vw,50px);right:22%;top:0}
+.o-fortune{--rot:-4deg;width:clamp(84px,8.5vw,112px);left:18%;top:36%}
+.o-horse{--rot:3deg;width:clamp(72px,7vw,96px);right:14%;top:33%}
+.o-key{--rot:6deg;width:clamp(56px,5.5vw,76px);left:16%;bottom:3%}
+.o-record{--rot:0deg;width:clamp(96px,9.5vw,128px);right:10%;bottom:4%}
 .hint{position:absolute;left:0;right:0;bottom:-1.8rem;text-align:center;font:.7rem var(--type);color:rgba(28,16,24,.55)}
 
 /* sections */
@@ -97,7 +97,7 @@ footer{background:var(--plum);color:var(--tan);text-align:center;padding:0 1rem 
   .hero{grid-template-columns:1fr;min-height:auto;padding-top:2rem}
   .name{font-size:clamp(3.6rem,17.5vw,6rem)}
   .objects{height:600px}
-  .o-ticket{top:1%;left:4%}.o-key{top:0;right:18%}.o-remote{top:37%;left:18%}.o-record{top:35%;right:8%}.o-horse{bottom:3%;left:10%}.o-fortune{bottom:5%;right:14%}
+  .o-ticket{top:1%;left:4%}.o-remote{top:0;right:22%}.o-fortune{top:36%;left:14%}.o-horse{top:33%;right:12%}.o-key{bottom:3%;left:14%}.o-record{bottom:4%;right:8%}
   .obj .tag{max-width:130px;white-space:normal;line-height:1.35}
   .cards{grid-template-columns:1fr}
   #about{grid-template-columns:1fr}
